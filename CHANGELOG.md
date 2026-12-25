@@ -1,5 +1,8 @@
 # 0.7.2
 
+* Require rules_shell 0.10.0, including its split Bash/POSIX runfiles library.
+  Existing launcher dependencies include both adjacent runfiles files.
+* Update development-only rules_python to 2.5.2.
 * Submit future Bazel Central Registry releases for Bazel 8.x and 9.x only.
 
 # 0.7.1
